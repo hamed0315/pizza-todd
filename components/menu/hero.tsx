@@ -41,9 +41,9 @@ export function Hero() {
             <Star className="size-3.5 fill-amber-500" aria-hidden="true" />
             {"داغ‌ترین پیتزای شهر"}
           </span>
-          <h1 className="mt-4 font-display text-5xl leading-[1.15] text-balance text-white md:text-7xl">
+          <h1 className="hero-title mt-4 font-display text-5xl leading-[1.15] text-balance text-white md:text-7xl">
             {"پیتزا سوخاری "}
-            <span className="text-red-600">پاز</span>
+            <span className="brand-red">پاز</span>
           </h1>
           <p className="mx-auto mt-3 max-w-sm text-sm leading-relaxed text-pretty text-zinc-400 md:mx-0 md:text-base">
             {"خمیر تازه هر روز، پنیر واقعی و سوخاری کرانچی. همین الان از سر میز سفارش بده."}

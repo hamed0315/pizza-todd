@@ -40,6 +40,17 @@ export function Footer() {
           <span>خیابان اصلی گوهردشت، ۱۲ شرقی، جنب خشکشویی</span>
         </div>
 
+        <div className="mt-3 text-xs text-zinc-400">
+          طراحی منوی دیجیتال با{" "}
+          <a
+            href="https://qr-menus.ir"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-bold text-amber-400 underline underline-offset-4 hover:text-amber-300"
+          >
+            QRMenu
+          </a>
+        </div>
         <div className="mt-8 text-xs text-zinc-600">
           © {new Date().getFullYear()} تمامی حقوق برای پیتزا پاز محفوظ است.
         </div>
