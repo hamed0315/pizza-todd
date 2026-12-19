@@ -21,7 +21,7 @@ export function Footer() {
         
         {/* آیکون‌ها (شماره تلفن دقیقاً روی آیکون تلفن لینک شده) */}
         <div className="flex items-center justify-center gap-4 mt-6" dir="ltr">
-          <a href="https://instagram.com/_pizzapazz" target="_blank" rel="noreferrer" className="flex size-12 items-center justify-center rounded-full bg-white/5 border border-white/10 text-zinc-300 transition-all duration-300 hover:bg-white/10 hover:border-white/20 hover:text-white hover:scale-110 hover:shadow-[0_0_20px_rgba(255,255,255,0.1)]">
+          <a href="https://instagram.com/pizzapazz_" target="_blank" rel="noreferrer" className="flex size-12 items-center justify-center rounded-full bg-white/5 border border-white/10 text-zinc-300 transition-all duration-300 hover:bg-white/10 hover:border-white/20 hover:text-white hover:scale-110 hover:shadow-[0_0_20px_rgba(255,255,255,0.1)]">
             <Instagram className="size-5" />
           </a>
           <a href="https://x.com/your_page" target="_blank" rel="noreferrer" className="flex size-12 items-center justify-center rounded-full bg-white/5 border border-white/10 text-zinc-300 transition-all duration-300 hover:bg-white/10 hover:border-white/20 hover:text-white hover:scale-110 hover:shadow-[0_0_20px_rgba(255,255,255,0.1)]">

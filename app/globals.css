@@ -12,3 +12,18 @@
   @page { size: A4 portrait; margin: 0; }
   body { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
 }
+
+@theme inline {
+  --font-sans: var(--font-vazir), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+  --font-display: var(--font-lalezar), var(--font-vazir), Tahoma, sans-serif;
+}
+
+.hero-title {
+  font-family: var(--font-lalezar), var(--font-vazir), Tahoma, sans-serif;
+  letter-spacing: 0.015em;
+  filter: drop-shadow(0 6px 28px rgba(220, 38, 38, 0.35));
+}
+.hero-title .brand-red {
+  color: #ff2a2a;
+  text-shadow: 0 0 28px rgba(255, 42, 42, 0.65), 0 0 60px rgba(255, 42, 42, 0.35);
+}
