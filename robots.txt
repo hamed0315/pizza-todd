@@ -1,5 +1,5 @@
-User-Agent: *
+
+User-agent: *
 Allow: /
 
-Host: https://pizza-paz.ir
 Sitemap: https://pizza-paz.ir/sitemap.xml
